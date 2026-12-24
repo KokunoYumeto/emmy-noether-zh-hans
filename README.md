@@ -2,6 +2,8 @@
 
 本仓库是埃米·诺特（Emmy Noether，1882—1935）数学著作集的简体中文译本，收录第1—43篇论文、M. Deuring记录的1929/30年冬季学期《超复量代数》讲义、H. Kapferer的论文及其与E. Noether合写的补充，以及书目、短讯与书评目录和参与编著的书籍目录。内容涵盖不变量、理想、域、代数与表示论，采用面向中国大陆读者的简体中文，以PDF和可编辑的LaTeX发布。
 
+**三十三篇论文的较新文本（2026年12月22日）。** 第1—16、18—31、33、35、36篇已对照德文原文全文通读并订正（Claude Opus 5.6，effort extra high）：[阅读简体中文译文](https://openmaths.org/editions/emmy-noether/2026-12-22/noether-selected-papers-1907-1930.pdf#page=2198)，见[德文原文及十种译本合集](https://openmaths.org/editions/emmy-noether/2026-12-22/)，附中文术语表和记号说明（[LaTeX 及其他文件](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-22)）。其余论文、讲义和书目见全集：
+
 [**阅读基本正文PDF（426页）**](https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/01-noether-zh-Hans-base.pdf) · [订正正文PDF（431页）](https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/download/noether-zh-Hans-2026-11-15-r2/04-noether-zh-Hans-emendations.pdf) · [2026年11月15日版（r2）的全部文件](https://github.com/KokunoYumeto/emmy-noether-zh-hans/releases/tag/noether-zh-Hans-2026-11-15-r2)
 
 [校订本 LaTeX 工作稿 (ZIP)](working-texts/noether-zh-Hans.zip) · [各版本的差异](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions)
